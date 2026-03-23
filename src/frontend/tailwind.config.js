@@ -15,11 +15,6 @@ export default {
       },
     },
     extend: {
-      fontFamily: {
-        display: ["Playfair Display", "Georgia", "serif"],
-        body: ["DM Sans", "system-ui", "sans-serif"],
-        accent: ["Instrument Serif", "Georgia", "serif"],
-      },
       colors: {
         border: "oklch(var(--border))",
         input: "oklch(var(--input))",
@@ -79,7 +74,6 @@ export default {
       },
       boxShadow: {
         xs: "0 1px 2px 0 rgba(0,0,0,0.05)",
-        glow: "0 0 60px -10px oklch(0.82 0.08 75 / 0.3)",
       },
       keyframes: {
         "accordion-down": {
