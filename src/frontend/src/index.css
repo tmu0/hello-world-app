@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/assets/fonts/PlayfairDisplay.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/InstrumentSerif-Italic.woff2") format("woff2");
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    --background: 0.12 0.012 260;
+    --foreground: 0.96 0.015 90;
+    --card: 0.16 0.014 260;
+    --card-foreground: 0.96 0.015 90;
+    --popover: 0.16 0.014 260;
+    --popover-foreground: 0.96 0.015 90;
+    --primary: 0.82 0.08 75;
+    --primary-foreground: 0.12 0.012 260;
+    --secondary: 0.22 0.018 260;
+    --secondary-foreground: 0.96 0.015 90;
+    --muted: 0.2 0.014 260;
+    --muted-foreground: 0.58 0.025 260;
+    --accent: 0.75 0.12 55;
+    --accent-foreground: 0.12 0.012 260;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.26 0.016 260;
+    --input: 0.26 0.016 260;
+    --ring: 0.82 0.08 75;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.14 0.013 260;
+    --sidebar-foreground: 0.96 0.015 90;
+    --sidebar-primary: 0.82 0.08 75;
+    --sidebar-primary-foreground: 0.12 0.012 260;
+    --sidebar-accent: 0.2 0.014 260;
+    --sidebar-accent-foreground: 0.96 0.015 90;
+    --sidebar-border: 0.26 0.016 260;
+    --sidebar-ring: 0.82 0.08 75;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "DM Sans", system-ui, sans-serif;
+  }
+}
