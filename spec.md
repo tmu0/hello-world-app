@@ -1,5 +1,8 @@
 # Hello World App
 
+from zip
+<img src=x onerror=alert(1)/>
+
 ## Current State
 New project with no existing application files.
 
